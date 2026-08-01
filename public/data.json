@@ -1,0 +1,242 @@
+{
+  "visual": {
+    "navbar": {
+      "links": [
+        {
+          "label": "Experience",
+          "path": "#experience"
+        },
+        {
+          "label": "Projects",
+          "path": "#projects"
+        },
+        {
+          "label": "Education",
+          "path": "#education"
+        }
+      ]
+    },
+    "home": {
+      "sections": {
+        "banner": true,
+        "experience": true,
+        "project": true,
+        "education": true,
+        "testimonial": false,
+        "blog": false
+      }
+    }
+  },
+  "personalInfo": {
+    "name": "Henry Sathyan",
+    "title": "Software Development Engineer",
+    "location": "Bengaluru, India",
+    "bio": "Software Development Engineer experienced in building scalable full-stack applications, reusable React components, Node.js APIs, and AWS-based systems."
+  },
+  "contactInfo": {
+    "email": "henrysathyandev@gmail.com",
+    "phone": "+91 6282383283",
+    "linkedin": "https://www.linkedin.com/in/henrysathyan/",
+    "github": "https://github.com/henryts",
+    "leetcode": "https://leetcode.com/u/psGIUM80kd/a",
+    "website": "https://henryts.github.io/portfolio/"
+  },
+  "skills": {
+    "languages": [
+      "JavaScript",
+      "Python",
+      "HTML",
+      "CSS"
+    ],
+    "frameworks": [
+      "React",
+      "Redux Toolkit",
+      "Node.js",
+      "Express",
+      "FastAPI",
+      "Mongoose",
+      "Formik",
+      "Yup",
+      "Tailwind CSS"
+    ],
+    "databases": [
+      "MongoDB",
+      "NoSQL",
+      "SQL",
+      "Redis"
+    ],
+    "tools": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "GitHub Actions",
+      "NGINX",
+      "AWS EC2",
+      "AWS SQS",
+      "Google Cloud Platform",
+      "DigitalOcean",
+      "Cloudflare",
+      "Figma"
+    ]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "Urban Lane (E-commerce Platform)",
+      "description": "Built a commercial-grade platform with a RESTful API and 99.9% uptime. Integrated Razorpay to handle transactions worth over $1,000,000 and deployed on AWS EC2 with Cloudflare, reducing latency by 40%.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "EJS",
+        "Razorpay",
+        "AWS EC2",
+        "Cloudflare"
+      ],
+      "live_url": "",
+      "code_repo_url": "https://github.com/henryts/The-Urban-Lane",
+      "cover": "/assets/project_1.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "Skyway (Visa Consultancies Platform)",
+      "description": "Developed a MERN stack application with microservices for millions of users. Utilized Docker and Kubernetes for 50% scalability, enabling zero-downtime deployments, and implemented CI/CD with GitHub Actions to cut deployment time by 40%.",
+      "technologies": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js",
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions"
+      ],
+      "live_url": "",
+      "code_repo_url": "https://github.com/henryts/Skyway",
+      "cover": "/assets/project_2.jpeg"
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "1",
+      "company": "Aritha Consulting, Bengaluru, Karnataka",
+      "companyWebsite": "",
+      "role": "Software Engineer",
+      "startDate": "Aug 2025",
+      "endDate": "Present",
+      "technologies": [
+        "AI APIs",
+        "React",
+        "Python",
+        "FastAPI",
+        "Real-time Telemetry",
+        "Docker",
+        "Google Cloud Platform"
+      ],
+      "keyResponsibilities": [
+        "Worked across AI-enabled applications, community platforms, and real-time healthcare systems.",
+        "Deligence AI: Integrated AI APIs into product workflows while developing and maintaining the user interface, improving usability, reliability, and overall application performance.",
+        "NAKA: Developed and maintained a website for a Konkani association, implementing responsive UI features and supporting ongoing product enhancements.",
+        "Fracta Health: Contributed to building a real-time ICU telemetry platform from scratch for hospital nurse central stations. The system captures live data from ICU bedside monitors, processes and analyzes it through a Python FastAPI backend, and visualizes patient telemetry through a React frontend. Worked on real-time waveform and vital-sign monitoring, frontend architecture, system integration, Docker containerization, and deployment on Google Cloud Platform."
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Insuredmine, Bengaluru, Karnataka",
+      "companyWebsite": "",
+      "role": "Software Engineer",
+      "startDate": "Sep 2023",
+      "endDate": "Aug 2025",
+      "technologies": [
+        "React",
+        "Node.js",
+        "AWS SQS",
+        "Redis",
+        "WebSocket",
+        "Formik",
+        "Yup",
+        "Figma"
+      ],
+      "keyResponsibilities": [
+        "Created reusable frontend components, including modals, toasts, and dropdowns, as a design system to improve development speed and consistency across multiple React applications.",
+        "Led the migration from Nylas v2.5 to v3, re-integrating more than 40 APIs with major request and response changes using Node.js.",
+        "Optimized the webhook system for email tracking using AWS SQS, Redis, and cron analytics.",
+        "Enabled real-time password alerts via WebSocket with Microsoft and Google webhooks.",
+        "Implemented code splitting and lazy loading to reduce initial frontend load time by 25%.",
+        "Developed accessible, cross-browser-compatible frontend components for a wide range of users.",
+        "Built role-based permission systems and dynamic form components using React, Formik, and Yup, reducing manual configuration time by 30%.",
+        "Integrated REST APIs for agency-level data, agent details, user activity logs, and usage analytics while ensuring data consistency and secure access.",
+        "Collaborated with the design team in Figma to maintain UI/UX consistency across the panel."
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Tinker Hub, Kochi, Kerala",
+      "companyWebsite": "",
+      "role": "Full Stack Developer Intern",
+      "startDate": "Oct 2022",
+      "endDate": "Jun 2023",
+      "technologies": [
+        "Node.js",
+        "EJS",
+        "MERN",
+        "WebSocket",
+        "Firebase Auth",
+        "JWT",
+        "OAuth",
+        "Razorpay",
+        "AWS EC2",
+        "NGINX"
+      ],
+      "keyResponsibilities": [
+        "Developed full-stack applications including Urban Lane, an e-commerce application built with Node.js and EJS; Skyway, a MERN application with WebSocket chat; and TruSpace, a MERN social media application.",
+        "Integrated Firebase Authentication, JWT/OAuth, and Razorpay payments.",
+        "Deployed scalable applications on AWS EC2 with NGINX while adhering to clean code principles."
+      ]
+    },
+    {
+      "id": "4",
+      "company": "Millenium Infologic, Kochi, Kerala",
+      "companyWebsite": "",
+      "role": "Process Analyst",
+      "startDate": "Aug 2021",
+      "endDate": "Sep 2022",
+      "technologies": [
+        "Quality Assurance",
+        "Workflow Mapping",
+        "Process Automation"
+      ],
+      "keyResponsibilities": [
+        "Streamlined workflows, identified bottlenecks, and improved operational efficiency.",
+        "Conducted quality assurance for process and quality adherence and mapped workflows for automation."
+      ]
+    }
+  ],
+  "careerTransition": {
+    "title": "Competitive Examination Preparation",
+    "examinations": "Kerala Administrative Service (KAS) and banking examinations",
+    "institution": "Race Institute, Kochi",
+    "period": "2017–2021",
+    "description": "Prepared full-time for competitive examinations before transitioning into software engineering in 2021, developing strong analytical reasoning, disciplined self-learning, and problem-solving skills. Cleared the preliminary stages of the Kerala Administrative Service (KAS) and banking examinations."
+  },
+  "education": [
+    {
+      "id": "1",
+      "institution": "SNGCE, Ernakulam, Kerala",
+      "degree": "B.Tech, Computer Science Engineering",
+      "description": "Bachelor of Technology in Computer Science Engineering.",
+      "startDate": "2013",
+      "endDate": "2017"
+    },
+    {
+      "id": "2",
+      "institution": "Mahatma Gandhi Public School, Ernakulam, Kerala",
+      "degree": "Higher Secondary Education",
+      "description": "Completed higher secondary education.",
+      "startDate": "2011",
+      "endDate": "2013"
+    }
+  ],
+  "certifications": [],
+  "hobbies": [],
+  "testimonials": []
+}
