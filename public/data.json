@@ -28,7 +28,7 @@
     }
   },
   "personalInfo": {
-    "name": "Henry Sathyan",
+    "name": "Hendry Sathyan",
     "title": "Software Development Engineer",
     "location": "Bengaluru, India",
     "bio": "Software Development Engineer experienced in building scalable full-stack applications, reusable React components, Node.js APIs, and AWS-based systems."
@@ -120,23 +120,35 @@
       "id": "1",
       "company": "Aritha Consulting, Bengaluru, Karnataka",
       "companyWebsite": "",
-      "role": "Software Engineer",
-      "startDate": "Aug 2025",
+      "role": "Full Stack Developer (MERN / FastAPI)",
+      "startDate": "Sep 2025",
       "endDate": "Present",
       "technologies": [
-        "AI APIs",
         "React",
         "Python",
         "FastAPI",
-        "Real-time Telemetry",
+        "WebSocket",
+        "Canvas 2D",
+        "WebGL",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "MsgPack",
+        "OpenAI",
+        "Claude",
+        "MCP",
         "Docker",
         "Google Cloud Platform"
       ],
       "keyResponsibilities": [
-        "Worked across AI-enabled applications, community platforms, and real-time healthcare systems.",
-        "Deligence AI: Integrated AI APIs into product workflows while developing and maintaining the user interface, improving usability, reliability, and overall application performance.",
-        "NAKA: Developed and maintained a website for a Konkani association, implementing responsive UI features and supporting ongoing product enhancements.",
-        "Fracta Health: Contributed to building a real-time ICU telemetry platform from scratch for hospital nurse central stations. The system captures live data from ICU bedside monitors, processes and analyzes it through a Python FastAPI backend, and visualizes patient telemetry through a React frontend. Worked on real-time waveform and vital-sign monitoring, frontend architecture, system integration, Docker containerization, and deployment on Google Cloud Platform."
+        "Built \"Pulse Loom\" for FractaHealth Technologies from zero to production in 4 months, unifying real-time telemetry from GE and Philips bedside monitors into a single clinical dashboard now deployed across 12 nurse stations / 150+ ICU beds.",
+        "Engineered a custom Canvas 2D waveform-rendering engine sustaining real-time ECG, RESP, and SpO2 visualization at 60 fps with sub-2 ms render latency across 32 concurrent patient streams — a clinical-grade reliability bar with zero tolerance for dropped frames.",
+        "Benchmarked an experimental WebGL rendering pipeline against the production Canvas 2D engine, measuring a 45% frame-rate improvement under high-density multi-monitor waveform load, informing the team's GPU-acceleration roadmap.",
+        "Designed and shipped an AI-assisted clinical workflow using OpenAI, Claude, and MCP tool calling for automated clinical note summarization and real-time alert triage, cutting 15+ hours/week of manual documentation for ICU nurses and intensivists.",
+        "Architected high-throughput FastAPI WebSocket endpoints using MsgPack binary serialization to stream multi-frequency telemetry (up to 512 Hz ECG) with sub-10 ms latency for real-time bedside waveform synchronization.",
+        "Developed modular FastAPI REST services with SQLAlchemy ORM, PostgreSQL connection pooling, and JWT role-based access control (RBAC), securing sensitive EHR/vitals endpoints and handling 10,000+ daily telemetry queries.",
+        "Owned frontend architecture for FractaHealth's flagship product end-to-end — from technical design through GCP Docker deployment — as the sole frontend engineer, eliminating dependency on the backend team for UI/UX decisions.",
+        "Cut internal engineering cycle time by adopting AI-assisted development (Claude, Cursor, Antigravity) for code generation, refactoring, and test creation, reducing feature PR turnaround by 40%.",
+        "Designed and launched NAKA's event-management platform solo (registrations, payments, bookings), processing 5,000+ registrations and $120K+ in payments since launch with zero downtime."
       ]
     },
     {
@@ -145,7 +157,7 @@
       "companyWebsite": "",
       "role": "Software Engineer",
       "startDate": "Sep 2023",
-      "endDate": "Aug 2025",
+      "endDate": "Jul 2025",
       "technologies": [
         "React",
         "Node.js",
@@ -157,12 +169,11 @@
         "Figma"
       ],
       "keyResponsibilities": [
-        "Created reusable frontend components, including modals, toasts, and dropdowns, as a design system to improve development speed and consistency across multiple React applications.",
-        "Led the migration from Nylas v2.5 to v3, re-integrating more than 40 APIs with major request and response changes using Node.js.",
-        "Optimized the webhook system for email tracking using AWS SQS, Redis, and cron analytics.",
-        "Enabled real-time password alerts via WebSocket with Microsoft and Google webhooks.",
-        "Implemented code splitting and lazy loading to reduce initial frontend load time by 25%.",
-        "Developed accessible, cross-browser-compatible frontend components for a wide range of users.",
+        "Built a reusable component library (modals, toasts, dropdowns) adopted across multiple React applications, cutting new-feature UI development time by 25%.",
+        "Led migration of the email module to a new provider version, re-integrating 40+ APIs with breaking contract changes across 4 weeks with zero production incidents and zero downtime.",
+        "Redesigned the email-tracking webhook pipeline with AWS SQS and Redis caching, cutting processing latency from 5s to under 1s and handling 100,000+ events/day.",
+        "Shipped real-time password and security alerts via WebSocket and Microsoft/Google OAuth webhooks, replacing periodic batch checks with instant, real-time compromise detection.",
+        "Reduced initial page-load time by 25% through code splitting, lazy loading, and bundle optimization, directly improving user experience for 4,000+ daily active users.",
         "Built role-based permission systems and dynamic form components using React, Formik, and Yup, reducing manual configuration time by 30%.",
         "Integrated REST APIs for agency-level data, agent details, user activity logs, and usage analytics while ensuring data consistency and secure access.",
         "Collaborated with the design team in Figma to maintain UI/UX consistency across the panel."
@@ -188,9 +199,9 @@
         "NGINX"
       ],
       "keyResponsibilities": [
-        "Developed full-stack applications including Urban Lane, an e-commerce application built with Node.js and EJS; Skyway, a MERN application with WebSocket chat; and TruSpace, a MERN social media application.",
-        "Integrated Firebase Authentication, JWT/OAuth, and Razorpay payments.",
-        "Deployed scalable applications on AWS EC2 with NGINX while adhering to clean code principles."
+        "Shipped three production full-stack applications solo: Urban Lane (Node.js/EJS e-commerce), Skyway (real-time MERN chat), and TruSpace (MERN social platform) — each taken from design to deployment.",
+        "Implemented Firebase/JWT/OAuth authentication and Razorpay payments across all three apps, following secure, production-grade authentication and payment-handling practices.",
+        "Deployed all applications to production on AWS EC2 with NGINX reverse proxy, following clean-code and application-security best practices."
       ]
     },
     {
@@ -206,8 +217,8 @@
         "Process Automation"
       ],
       "keyResponsibilities": [
-        "Streamlined workflows, identified bottlenecks, and improved operational efficiency.",
-        "Conducted quality assurance for process and quality adherence and mapped workflows for automation."
+        "Analyzed and streamlined operational workflows, identified process bottlenecks, and proposed improvements to increase efficiency.",
+        "Performed quality-assurance checks, ensured process compliance, and created detailed workflow maps as a foundation for future automation."
       ]
     }
   ],

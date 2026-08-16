@@ -7,9 +7,9 @@ import Navbar from "@/components/ui/navbar";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Henry Sathyan | Software Development Engineer",
+  title: "Hendry Sathyan | Software Development Engineer",
   description:
-    "Portfolio of Henry Sathyan, a Software Development Engineer specializing in React, Node.js, and scalable full-stack applications.",
+    "Portfolio of Hendry Sathyan, a Software Development Engineer specializing in React, Node.js, and scalable full-stack applications.",
 };
 
 export default function RootLayout({

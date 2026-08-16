@@ -38,7 +38,7 @@ export default async function Home() {
               src="/assets/hendry-profile.jpg"
               width={280}
               height={280}
-              alt="Henry Sathyan"
+              alt="Hendry Sathyan"
               className="mx-auto aspect-square overflow-hidden object-cover object-center rounded-full"
             />
           </div>
