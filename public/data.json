@@ -83,7 +83,7 @@
     {
       "id": "1",
       "title": "Urban Lane (E-commerce Platform)",
-      "description": "Built a commercial-grade platform with a RESTful API and 99.9% uptime. Integrated Razorpay to handle transactions worth over $1,000,000 and deployed on AWS EC2 with Cloudflare, reducing latency by 40%.",
+      "description": "Portfolio project: a full-stack e-commerce store with OTP login, product filters, cart and coupons, Razorpay and PayPal checkout, and an admin panel for orders, banners and sales reports. Deployed on AWS EC2.",
       "technologies": [
         "Node.js",
         "Express",
@@ -95,24 +95,23 @@
       ],
       "live_url": "",
       "code_repo_url": "https://github.com/henryts/The-Urban-Lane",
-      "cover": "/assets/project_1.jpeg"
+      "cover": "/assets/urban-lane.svg"
     },
     {
       "id": "2",
-      "title": "Skyway (Visa Consultancies Platform)",
-      "description": "Developed a MERN stack application with microservices for millions of users. Utilized Docker and Kubernetes for 50% scalability, enabling zero-downtime deployments, and implemented CI/CD with GitHub Actions to cut deployment time by 40%.",
+      "title": "TruSpace (Social Media App)",
+      "description": "Portfolio project: a full-stack MERN social media app with user profiles, posts, likes and comments, using JWT and Firebase for authentication.",
       "technologies": [
         "MongoDB",
         "Express",
         "React",
         "Node.js",
-        "Docker",
-        "Kubernetes",
-        "GitHub Actions"
+        "Redux Toolkit",
+        "Firebase"
       ],
       "live_url": "",
-      "code_repo_url": "https://github.com/henryts/Skyway",
-      "cover": "/assets/project_2.jpeg"
+      "code_repo_url": "https://github.com/henryts/truSpace",
+      "cover": "/assets/truspace.svg"
     }
   ],
   "workExperience": [
@@ -146,7 +145,7 @@
         "Designed and shipped an AI-assisted clinical workflow using OpenAI, Claude, and MCP tool calling for automated clinical note summarization and real-time alert triage, cutting 15+ hours/week of manual documentation for ICU nurses and intensivists.",
         "Architected high-throughput FastAPI WebSocket endpoints using MsgPack binary serialization to stream multi-frequency telemetry (up to 512 Hz ECG) with sub-10 ms latency for real-time bedside waveform synchronization.",
         "Developed modular FastAPI REST services with SQLAlchemy ORM, PostgreSQL connection pooling, and JWT role-based access control (RBAC), securing sensitive EHR/vitals endpoints and handling 10,000+ daily telemetry queries.",
-        "Owned frontend architecture for FractaHealth's flagship product end-to-end — from technical design through GCP Docker deployment — as the sole frontend engineer, eliminating dependency on the backend team for UI/UX decisions.",
+        "Owned the FractaHealth product end to end as sole full stack product engineer, from technical design to Docker deployment on GCP, and managed QA and end-to-end automated testing with Playwright.",
         "Cut internal engineering cycle time by adopting AI-assisted development (Claude, Cursor, Antigravity) for code generation, refactoring, and test creation, reducing feature PR turnaround by 40%.",
         "Designed and launched NAKA's event-management platform solo (registrations, payments, bookings), processing 5,000+ registrations and $120K+ in payments since launch with zero downtime."
       ]
@@ -199,9 +198,9 @@
         "NGINX"
       ],
       "keyResponsibilities": [
-        "Shipped three production full-stack applications solo: Urban Lane (Node.js/EJS e-commerce), Skyway (real-time MERN chat), and TruSpace (MERN social platform) — each taken from design to deployment.",
-        "Implemented Firebase/JWT/OAuth authentication and Razorpay payments across all three apps, following secure, production-grade authentication and payment-handling practices.",
-        "Deployed all applications to production on AWS EC2 with NGINX reverse proxy, following clean-code and application-security best practices."
+        "Built three full-stack portfolio applications solo: Urban Lane (Node.js/EJS e-commerce), Skyway (real-time MERN chat), and TruSpace (MERN social platform) — each taken from design to deployment.",
+        "Implemented Firebase/JWT/OAuth authentication and Razorpay payments across the apps.",
+        "Deployed the applications on AWS EC2 with NGINX as a reverse proxy."
       ]
     },
     {
