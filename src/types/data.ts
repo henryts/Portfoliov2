@@ -41,11 +41,9 @@ export interface ContactInfo {
   website: string;
 }
 
-export interface Skills {
-  languages: string[];
-  frameworks: string[];
-  databases: string[];
-  tools: string[];
+export interface SkillGroup {
+  category: string;
+  items: string[];
 }
 
 export interface Project {
@@ -103,7 +101,7 @@ export interface Certification {
 export interface Data {
   personalInfo: PersonalInfo;
   contactInfo: ContactInfo;
-  skills: Skills;
+  skills: SkillGroup[];
   projects: Project[];
   workExperience: WorkExperience[];
   careerTransition: CareerTransition;

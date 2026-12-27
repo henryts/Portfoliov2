@@ -234,6 +234,28 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Skills Section */}
+      <section
+        id="skills"
+        className="container max-w-5xl mx-auto py-12 md:py-16 lg:py-20"
+      >
+        <h2 className="font-bold text-3xl md:text-5xl mb-12">Skills</h2>
+        <div className="grid gap-6">
+          {data.skills.map((group) => (
+            <div key={group.category} className="space-y-2">
+              <h3 className="text-lg font-semibold">{group.category}</h3>
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <Badge key={item} variant="secondary">
+                    {item}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Education Section */}
       <section
         id="education"

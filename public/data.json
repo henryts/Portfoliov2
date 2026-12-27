@@ -11,6 +11,10 @@
           "path": "#projects"
         },
         {
+          "label": "Skills",
+          "path": "#skills"
+        },
+        {
           "label": "Education",
           "path": "#education"
         }
@@ -29,9 +33,9 @@
   },
   "personalInfo": {
     "name": "Hendry Sathyan",
-    "title": "Software Development Engineer",
+    "title": "Software Engineer | Full-Stack and AI Systems",
     "location": "Bengaluru, India",
-    "bio": "Software Development Engineer experienced in building scalable full-stack applications, reusable React components, Node.js APIs, and AWS-based systems."
+    "bio": "Versatile Software Engineer with 4 years of experience designing and delivering scalable, production-ready solutions across frontend, backend and AI. Experienced in working directly with customers, from on-site client visits to resolving production issues. Builds LLM applications with RAG, AI agents and MCP."
   },
   "contactInfo": {
     "email": "henrysathyandev@gmail.com",
@@ -41,44 +45,74 @@
     "leetcode": "https://leetcode.com/u/psGIUM80kd/a",
     "website": "https://henryts.github.io/portfolio/"
   },
-  "skills": {
-    "languages": [
-      "JavaScript",
-      "Python",
-      "HTML",
-      "CSS"
-    ],
-    "frameworks": [
-      "React",
-      "Redux Toolkit",
-      "Node.js",
-      "Express",
-      "FastAPI",
-      "Mongoose",
-      "Formik",
-      "Yup",
-      "Tailwind CSS"
-    ],
-    "databases": [
-      "MongoDB",
-      "NoSQL",
-      "SQL",
-      "Redis"
-    ],
-    "tools": [
-      "Docker",
-      "Kubernetes",
-      "CI/CD",
-      "GitHub Actions",
-      "NGINX",
-      "AWS EC2",
-      "AWS SQS",
-      "Google Cloud Platform",
-      "DigitalOcean",
-      "Cloudflare",
-      "Figma"
-    ]
-  },
+  "skills": [
+    {
+      "category": "AI",
+      "items": [
+        "RAG",
+        "Vector databases",
+        "AI agents",
+        "Model Context Protocol (MCP)",
+        "Tool calling",
+        "OpenAI API",
+        "Claude",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "category": "Backend and data",
+      "items": [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "Node.js",
+        "Express",
+        "REST",
+        "WebSocket",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "JavaScript (ES6+)",
+        "React",
+        "Redux Toolkit",
+        "Zustand",
+        "Tailwind CSS",
+        "Canvas 2D",
+        "WebGL"
+      ]
+    },
+    {
+      "category": "Cloud and delivery",
+      "items": [
+        "GCP",
+        "AWS EC2",
+        "AWS SQS",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD",
+        "NGINX",
+        "Playwright"
+      ]
+    },
+    {
+      "category": "Integrations and security",
+      "items": [
+        "OAuth",
+        "JWT",
+        "RBAC",
+        "Firebase Authentication",
+        "Google APIs",
+        "Microsoft APIs",
+        "Razorpay"
+      ]
+    }
+  ],
   "projects": [
     {
       "id": "1",
@@ -117,12 +151,14 @@
   "workExperience": [
     {
       "id": "1",
-      "company": "Aritha Consulting, Bengaluru, Karnataka",
+      "company": "Aritha Consulting Services, Bengaluru",
       "companyWebsite": "",
-      "role": "Full Stack Developer (MERN / FastAPI)",
+      "role": "Full Stack Developer",
       "startDate": "Sep 2025",
       "endDate": "Present",
       "technologies": [
+        "RAG",
+        "AI agents",
         "React",
         "Python",
         "FastAPI",
@@ -136,23 +172,25 @@
         "Claude",
         "MCP",
         "Docker",
-        "Google Cloud Platform"
+        "Google Cloud Platform",
+        "Playwright"
       ],
       "keyResponsibilities": [
-        "Built \"Pulse Loom\" for FractaHealth Technologies from zero to production in 4 months, unifying real-time telemetry from GE and Philips bedside monitors into a single clinical dashboard now deployed across 12 nurse stations / 150+ ICU beds.",
-        "Engineered a custom Canvas 2D waveform-rendering engine sustaining real-time ECG, RESP, and SpO2 visualization at 60 fps with sub-2 ms render latency across 32 concurrent patient streams — a clinical-grade reliability bar with zero tolerance for dropped frames.",
-        "Benchmarked an experimental WebGL rendering pipeline against the production Canvas 2D engine, measuring a 45% frame-rate improvement under high-density multi-monitor waveform load, informing the team's GPU-acceleration roadmap.",
-        "Designed and shipped an AI-assisted clinical workflow using OpenAI, Claude, and MCP tool calling for automated clinical note summarization and real-time alert triage, cutting 15+ hours/week of manual documentation for ICU nurses and intensivists.",
-        "Architected high-throughput FastAPI WebSocket endpoints using MsgPack binary serialization to stream multi-frequency telemetry (up to 512 Hz ECG) with sub-10 ms latency for real-time bedside waveform synchronization.",
-        "Developed modular FastAPI REST services with SQLAlchemy ORM, PostgreSQL connection pooling, and JWT role-based access control (RBAC), securing sensitive EHR/vitals endpoints and handling 10,000+ daily telemetry queries.",
+        "Building AI SDLC, a project management tool powered by RAG and AI agents.",
+        "Visited hospitals for client FractaHealth and worked directly with doctors and nursing station staff to analyze their analytics needs, then changed the system design to match.",
+        "Built Pulse Loom for FractaHealth from zero to production in 4 months, integrating live telemetry from GE and Philips bedside monitors into one clinical dashboard deployed across 12 nurse stations and 150+ ICU beds.",
+        "Designed and shipped an AI-assisted clinical workflow with OpenAI, Claude and MCP tool calling that summarizes clinical notes and triages alerts in real time, cutting 15+ hours a week of ICU documentation.",
         "Owned the FractaHealth product end to end as sole full stack product engineer, from technical design to Docker deployment on GCP, and managed QA and end-to-end automated testing with Playwright.",
-        "Cut internal engineering cycle time by adopting AI-assisted development (Claude, Cursor, Antigravity) for code generation, refactoring, and test creation, reducing feature PR turnaround by 40%.",
-        "Designed and launched NAKA's event-management platform solo (registrations, payments, bookings), processing 5,000+ registrations and $120K+ in payments since launch with zero downtime."
+        "Architected FastAPI WebSocket endpoints with MsgPack that stream telemetry at up to 512 Hz in under 10 ms.",
+        "Secured EHR and vitals data behind role-based FastAPI services on PostgreSQL, handling 10,000+ queries a day.",
+        "Engineered a Canvas 2D engine that renders ECG, RESP and SpO2 waveforms at 60 fps across 32 concurrent patient streams, then benchmarked a WebGL alternative at 45% higher frame rate to inform the GPU roadmap.",
+        "Designed, built and launched the NAKA event-management platform solo, covering registrations, bookings and payments. It has processed 5,000+ registrations and $120K+ in payments with zero downtime.",
+        "Adopted AI-assisted development (Claude, Cursor) for code and tests, cutting feature PR turnaround by 40%."
       ]
     },
     {
       "id": "2",
-      "company": "Insuredmine, Bengaluru, Karnataka",
+      "company": "InsuredMine, Bengaluru",
       "companyWebsite": "",
       "role": "Software Engineer",
       "startDate": "Sep 2023",
@@ -168,11 +206,12 @@
         "Figma"
       ],
       "keyResponsibilities": [
-        "Built a reusable component library (modals, toasts, dropdowns) adopted across multiple React applications, cutting new-feature UI development time by 25%.",
-        "Led migration of the email module to a new provider version, re-integrating 40+ APIs with breaking contract changes across 4 weeks with zero production incidents and zero downtime.",
-        "Redesigned the email-tracking webhook pipeline with AWS SQS and Redis caching, cutting processing latency from 5s to under 1s and handling 100,000+ events/day.",
-        "Shipped real-time password and security alerts via WebSocket and Microsoft/Google OAuth webhooks, replacing periodic batch checks with instant, real-time compromise detection.",
-        "Reduced initial page-load time by 25% through code splitting, lazy loading, and bundle optimization, directly improving user experience for 4,000+ daily active users.",
+        "Led the migration of the email module to a new provider version, re-integrating 40+ APIs with breaking contract changes in 4 weeks with zero downtime and zero production incidents.",
+        "Worked directly with customers and the support team at Nylas, the third-party email provider, to resolve email issues.",
+        "Rebuilt email-tracking webhooks on AWS SQS and Redis, cutting delay from 5 s to under 1 s at 100,000+ events/day.",
+        "Resolved inbox loading lag with a Redis cache across email folders, avoiding database lookups and API calls.",
+        "Built real-time password and security alerts with WebSocket and Microsoft and Google OAuth webhooks.",
+        "Cut initial page load by 25% for 4,000+ daily active users, and built a shared React component library that cut UI development time for new features by 25%.",
         "Built role-based permission systems and dynamic form components using React, Formik, and Yup, reducing manual configuration time by 30%.",
         "Integrated REST APIs for agency-level data, agent details, user activity logs, and usage analytics while ensuring data consistency and secure access.",
         "Collaborated with the design team in Figma to maintain UI/UX consistency across the panel."
@@ -180,7 +219,7 @@
     },
     {
       "id": "3",
-      "company": "Tinker Hub, Kochi, Kerala",
+      "company": "Tinker Hub, Kochi",
       "companyWebsite": "",
       "role": "Full Stack Developer Intern",
       "startDate": "Oct 2022",
@@ -198,14 +237,12 @@
         "NGINX"
       ],
       "keyResponsibilities": [
-        "Built three full-stack portfolio applications solo: Urban Lane (Node.js/EJS e-commerce), Skyway (real-time MERN chat), and TruSpace (MERN social platform) — each taken from design to deployment.",
-        "Implemented Firebase/JWT/OAuth authentication and Razorpay payments across the apps.",
-        "Deployed the applications on AWS EC2 with NGINX as a reverse proxy."
+        "Built three full-stack portfolio applications solo, from design to deployment on AWS EC2 with NGINX: an e-commerce store, a real-time chat app and a social platform, with OAuth/JWT authentication and Razorpay payments."
       ]
     },
     {
       "id": "4",
-      "company": "Millenium Infologic, Kochi, Kerala",
+      "company": "Millenium Infologic, Kochi",
       "companyWebsite": "",
       "role": "Process Analyst",
       "startDate": "Aug 2021",
@@ -216,17 +253,16 @@
         "Process Automation"
       ],
       "keyResponsibilities": [
-        "Analyzed and streamlined operational workflows, identified process bottlenecks, and proposed improvements to increase efficiency.",
-        "Performed quality-assurance checks, ensured process compliance, and created detailed workflow maps as a foundation for future automation."
+        "Mapped operational workflows as a foundation for automation, identified bottlenecks and proposed improvements."
       ]
     }
   ],
   "careerTransition": {
-    "title": "Competitive Examination Preparation",
-    "examinations": "Kerala Administrative Service (KAS) and banking examinations",
+    "title": "Government Examination Courses and Preparation",
+    "examinations": "GATE, SSC and Kerala Administrative Service (KAS)",
     "institution": "Race Institute, Kochi",
     "period": "2017–2021",
-    "description": "Prepared full-time for competitive examinations before transitioning into software engineering in 2021, developing strong analytical reasoning, disciplined self-learning, and problem-solving skills. Cleared the preliminary stages of the Kerala Administrative Service (KAS) and banking examinations."
+    "description": "Prepared full-time for competitive examinations before transitioning into software engineering in 2021, developing strong analytical reasoning, disciplined self-learning, and problem-solving skills. Cleared the preliminary stage of the Kerala Administrative Service (KAS) examination."
   },
   "education": [
     {
